@@ -12,4 +12,4 @@
 
 ## Project Status
 
-🟡 In Progress
+In Progress
