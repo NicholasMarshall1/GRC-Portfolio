@@ -57,7 +57,7 @@ This repository is a collection of Governance, Risk, and Compliance (GRC) projec
 
 ## Disclaimer
 
-All of the organizations, assets, vulnerabilities, assessment findings, and any scenarios shown here are fictional and were created for the purpose of my education and professional development purposes. 
+All organizations, assets, vulnerabilities, assessment findings, and scenarios presented in this repository are fictional and were created for my education and professional development.
 
 ## Author
 
